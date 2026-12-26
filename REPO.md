@@ -23,14 +23,12 @@ below are generated: `make docs-index` rewrites them, and `make lint` fails whil
 **Directories**
 
 - [`ansible/`](ansible/PURPOSE.md): The ansible stack - an Ansible collection, its checks, its make targets and its release to Galaxy.
-- [`ci/`](ci/PURPOSE.md): The script that selects which molecule scenarios a change needs.
 - [`data/`](data/PURPOSE.md): Local datasets, exports and large fixtures for this checkout.
 - [`docs/`](docs/PURPOSE.md): This project's documentation, committed and reviewed like code.
 - [`logs/`](logs/PURPOSE.md): Agent session output, run logs and scratch files for this checkout.
 - [`make/`](make/PURPOSE.md): The make bridge every repo includes, so `make <target>` works the same on the host and in the devcontainer.
 - [`meta/`](meta/PURPOSE.md): The collection's runtime metadata - the ansible-core versions it supports.
 - [`roles/`](roles/PURPOSE.md): The collection's roles, one directory each.
-- [`tests/`](tests/PURPOSE.md): The collection's ansible-test sanity ignores, one file per ansible-core version.
 - [`tools/`](tools/PURPOSE.md): The host bootstrap (dev.py), the one piece of behaviour copied into every repo.
 
 <!-- dk:index:end -->

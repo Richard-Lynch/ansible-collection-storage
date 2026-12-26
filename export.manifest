@@ -17,7 +17,6 @@
 .githooks/pre-commit
 .githooks/pre-push
 .github/CODEOWNERS
-.github/actionlint.yaml
 .github/repo-settings.json
 .github/rulesets/ci-ansible.json
 .github/rulesets/main.json
@@ -26,10 +25,7 @@
 .github/workflows/ansible-disclose.yml
 .github/workflows/ansible-release.yml
 .github/workflows/ansible.yml
-.github/workflows/ci.yml
 .github/workflows/core.yml
-.github/workflows/disclose.yml
-.github/workflows/release.yml
 .github/workflows/runner-guards.yml
 .github/workflows/template-drift.yml
 .gitignore
@@ -50,12 +46,9 @@ ansible/collection.py
 ansible/pyproject.toml
 ansible/stack.mk
 ansible/uv.lock
-ci/PURPOSE.md
-ci/affected-scenarios.sh
 compose.yaml
 configured_roles.txt
 data/PURPOSE.md
-deps-baseline.json
 devkit.toml
 docs/PURPOSE.md
 docs/template/ansible.md
@@ -159,10 +152,6 @@ roles/truenas_storage/molecule/default/verify.yml
 roles/truenas_storage/tasks/_resolve_defaults.yml
 roles/truenas_storage/tasks/main.yml
 roles/truenas_storage/vars/main.yml
-tests/PURPOSE.md
-tests/sanity/ignore-2.19.txt
-tests/sanity/ignore-2.20.txt
-tests/sanity/ignore-2.21.txt
 tools/PURPOSE.md
 tools/dev.py
 typos.base.toml
